@@ -1,5 +1,5 @@
 # Examples for IOT integrationExamps
-In this directory you can find example configurations for openhab and homeassist. They add a basic support for the mqtt messages comming from DALY-BMS-to-MQTT device.
+In this directory you can find example configurations for Home Assistant. They add a basic support for the mqtt messages comming from VICTRON-to-MQTT device.
 
 In the examples the mqtt topic is starting with VictronTestlauf/, please adapt if you have configured a different name and start topic in your device.
 
