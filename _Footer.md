@@ -1,71 +1,20 @@
-  sensor:
-    - state_topic: "VictronTestlauf/Alive"
-      name: "VictronTestlauf Alive"
-    - state_topic: "VictronTestlauf/Wifi_RSSI"
-      name: "VictronTestlauf Wifi RSSI"
-      unit_of_measurement: "dBm"
-      icon: mdi:wifi-arrow-left-right
-    - state_topic: "VictronTestlauf/ESP_Data"
-      name: "VictronTestlauf Data"
-    - state_topic: "VictronTestlauf/IP"
-      name: "VictronTestlauf IP"
-      icon: mdi:web
-    - state_topic: "VictronTestlauf/Firmware_version_16"
-      name: "VictronTestlauf FW Version"
-      icon: mdi:web
-    - state_topic: "VictronTestlauf/Voltage"
-      name: "VictronTestlauf Batteriespannung"
-      unit_of_measurement: "V"
-      icon: mdi:sine-wave
-    - state_topic: "VictronTestlauf/Battery_current"
-      name: "VictronTestlauf Batteriestrom"
-      unit_of_measurement: "A"
-      icon: mdi:sine-wave
-    - state_topic: "VictronTestlauf/Panel_voltage"
-      name: "VictronTestlauf Solarspannung"
-      unit_of_measurement: "V"
-      icon: mdi:sine-wave
-    - state_topic: "VictronTestlauf/Panel_power"
-      name: "VictronTestlauf Solarstrom"
-      unit_of_measurement: "A"
-      icon: mdi:sine-wave
-    - state_topic: "VictronTestlauf/Operation_state"
-      name: "VictronTestlauf Operationsmodus"
-    - state_topic: "VictronTestlauf/Load_output_state"
-      name: "VictronTestlauf Lastausgang Status"
-    - state_topic: "VictronTestlauf/Load_current"
-      name: "VictronTestlauf Lastausgang Strom"
-      unit_of_measurement: "A"
-      icon: mdi:sine-wave
-    - state_topic: "VictronTestlauf/total_kWh"
-      name: "VictronTestlauf Gesamtertrag"
-      unit_of_measurement: "kWh"
-      icon: mdi:sine-wave
-    - state_topic: "VictronTestlauf/today_kWh"
-      name: "VictronTestlauf Tagesertrag"
-      unit_of_measurement: "kWh"
-      icon: mdi:sine-wave
-    - state_topic: "VictronTestlauf/Max_pow_today"
-      name: "VictronTestlauf Maximale Heutige Leistung"
-      unit_of_measurement: "W"
-      icon: mdi:sine-wave
-    - state_topic: "VictronTestlauf/Max_pow_yesterday"
-      name: "VictronTestlauf Maximale Vortags Leistung"
-      unit_of_measurement: "W"
-      icon: mdi:sine-wave
-    - state_topic: "VictronTestlauf/Yesterday_kWh"
-      name: "VictronTestlauf Vortagesertrag"
-      unit_of_measurement: "kWh"
-      icon: mdi:sine-wave
-    - state_topic: "VictronTestlauf/Day"
-      name: "VictronTestlauf Tage"
-    - state_topic: "VictronTestlauf/ESP_Data"
-      value_template: "{{ value_json.ESP_VCC }}"
-      name: "VictronTestlauf ESP VCC"
-      unit_of_measurement: "V"      
-    - state_topic: "VictronTestlauf/ESP_Data"
-      value_template: "{{ value_json.sw_version }}"
-      name: "VictronTestlauf Victron2MQTT FW-Version"      
+# Examples for IOT integrationExamps
+In this directory you can find example configurations for openhab and homeassist. They add a basic support for the mqtt messages comming from DALY-BMS-to-MQTT device.
 
+In the examples the mqtt topic is starting with VictronTestlauf/, please adapt if you have configured a different name and start topic in your device.
 
+## Directories:
 
+### Home Assistant:
+
+![FB7BA762-8E4A-44AE-871A-71B555B544DC](https://github.com/Jarnsen/Victron2MQTT-HomeAssistant/assets/15807572/291ae317-ea9a-41d5-8f39-f58f83224279)
+
+![5E542BEE-3A39-4E88-B727-84F478D05E92](https://github.com/Jarnsen/Victron2MQTT-HomeAssistant/assets/15807572/fa826d40-f2a5-46da-9223-b867bd0fe644)
+
+This contains the example configurations for HomeAssistant. A prerequesite is a completely configured mqtt support.
+
+You can either add the content of mqtt-victron.yaml directly into the configuration.yaml file or add something similar like
+
+mqtt: !include mqtt-victron.yaml
+
+shown in the example configuration.yaml file.
