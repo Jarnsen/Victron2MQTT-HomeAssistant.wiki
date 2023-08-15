@@ -1,8 +1,5 @@
-##################################
 # VICTRON CONFIGURATION
-##################################
   sensor:
-
     - state_topic: "VictronTestlauf/Alive"
       name: "VictronTestlauf Alive"
     - state_topic: "VictronTestlauf/Wifi_RSSI"
