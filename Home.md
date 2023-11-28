@@ -68,3 +68,7 @@ https://youtu.be/44vWgvT_wQc
 
 ![image](https://github.com/Jarnsen/Victron2MQTT-HomeAssistant/assets/15807572/1390ebcb-c7fc-4e1a-b3e2-eed5ead22c6e)
 ![image](https://github.com/Jarnsen/Victron2MQTT-HomeAssistant/assets/15807572/0cb1f041-ab9a-4a68-8e51-2d92d38edcbe)
+
+# If there no data in the dashboard, reboot Home Assistant!!!
+
+thanks to @Jarnsen for the work!!!
