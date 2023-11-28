@@ -8,14 +8,13 @@ The integration of Victron2MQTT in HomeAssistant has changed fundamentally. Soft
 https://youtu.be/44vWgvT_wQc
 
 
-**2. Victon2MQTT must be installed and configured.**
+**2. Victon2MQTT must be installed and MQTT configured.**
 
-![Screenshot 2023-09-07 075022](https://github.com/Jarnsen/Victron2MQTT-HomeAssistant/assets/15807572/1f66c7d1-dbbb-4d02-9ed4-1f4c0320ef77)
-
+![image](https://github.com/Jarnsen/Victron2MQTT-HomeAssistant/assets/15807572/a20f7c4e-f3c0-4eeb-bad2-d8fbbb7dca31)
 
 **3. There must be data in the WebUI.**
 
-![Screenshot 2023-09-07 075352](https://github.com/Jarnsen/Victron2MQTT-HomeAssistant/assets/15807572/043721fe-8582-4b6f-b0bd-2c1b6269d62c)
+![image](https://github.com/Jarnsen/Victron2MQTT-HomeAssistant/assets/15807572/b34180dc-605f-4dc1-b107-424a5b1bc7e4)
 
 
 
@@ -26,14 +25,25 @@ https://youtu.be/44vWgvT_wQc
 
 **1. Check whether data is available in the WebUI!!**
 
-![Screenshot 2023-09-07 075352](https://github.com/Jarnsen/Victron2MQTT-HomeAssistant/assets/15807572/043721fe-8582-4b6f-b0bd-2c1b6269d62c)
+![image](https://github.com/Jarnsen/Victron2MQTT-HomeAssistant/assets/15807572/b34180dc-605f-4dc1-b107-424a5b1bc7e4)
 
 
 
-**2. Go to the address bar of the browser in WebUI and enter http://WebUI-IP/set?ha**
+**2. Go to Settings**
 
-![Screenshot 2023-09-07 080804](https://github.com/Jarnsen/Victron2MQTT-HomeAssistant/assets/15807572/238b1aef-4cef-4647-826c-79eb339895a5)
-![Screenshot 2023-09-07 081056](https://github.com/Jarnsen/Victron2MQTT-HomeAssistant/assets/15807572/8726577e-548b-4b60-a992-06eece8a26c2)
+![image](https://github.com/Jarnsen/Victron2MQTT-HomeAssistant/assets/15807572/1a44df59-47a2-4405-95d1-6e60d65fc1ff)
+
+
+**3. Go to Configure and click HA Discovery on**
+
+![image](https://github.com/Jarnsen/Victron2MQTT-HomeAssistant/assets/15807572/a36ac157-e226-4cdd-b34c-b91bf7b742ea)
+
+
+**4. Click Save settings, the ESP will do a reboot**
+
+![image](https://github.com/Jarnsen/Victron2MQTT-HomeAssistant/assets/15807572/892fb7ec-e652-49da-a933-d5eb38a1fe5a)
+
+![image](https://github.com/Jarnsen/Victron2MQTT-HomeAssistant/assets/15807572/b90a2862-f519-4f4d-b275-defad03a21f7)
 
 
 
@@ -49,10 +59,12 @@ https://youtu.be/44vWgvT_wQc
 
 **2. The device itself**
 
-![Screenshot 2023-09-07 083039](https://github.com/Jarnsen/Victron2MQTT-HomeAssistant/assets/15807572/fb6d1b2d-b08f-4e08-a3c6-0fb530753c70)
+![image](https://github.com/Jarnsen/Victron2MQTT-HomeAssistant/assets/15807572/6ca7203b-5e23-49bd-87ab-6d318f8185eb)
+![image](https://github.com/Jarnsen/Victron2MQTT-HomeAssistant/assets/15807572/b2b53730-de63-42a5-9978-ee6d405f9c99)
 
 
 
 **3. In the dashboard**
 
-![Screenshot 2023-09-07 083615](https://github.com/Jarnsen/Victron2MQTT-HomeAssistant/assets/15807572/088c8a81-bc1c-4a4a-b103-45d3534bd173)
+![image](https://github.com/Jarnsen/Victron2MQTT-HomeAssistant/assets/15807572/1390ebcb-c7fc-4e1a-b3e2-eed5ead22c6e)
+![image](https://github.com/Jarnsen/Victron2MQTT-HomeAssistant/assets/15807572/0cb1f041-ab9a-4a68-8e51-2d92d38edcbe)
