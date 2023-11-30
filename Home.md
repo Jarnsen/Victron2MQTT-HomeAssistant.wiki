@@ -28,12 +28,20 @@ https://youtu.be/44vWgvT_wQc
 ![image](https://github.com/Jarnsen/Victron2MQTT-HomeAssistant/assets/15807572/b34180dc-605f-4dc1-b107-424a5b1bc7e4)
 
 
-
+**2.
 **2. Go to Settings**
 
 ![image](https://github.com/Jarnsen/Victron2MQTT-HomeAssistant/assets/15807572/1a44df59-47a2-4405-95d1-6e60d65fc1ff)
 
 
+**3. Go to Configure and click HA Discovery on**
+
+![image](https://github.com/Jarnsen/Victron2MQTT-HomeAssistant/assets/15807572/a36ac157-e226-4cdd-b34c-b91bf7b742ea)
+
+
+**4. Click Save settings, the ESP will do a reboot**
+
+![image](https://github.com/Jarnsen/Victron2MQTT-HomeAssistant/assets/15807572/892fb7ec-e652-49da-a933-d5eb38a1fe5a)
 **3. Go to Configure and click HA Discovery on**
 
 ![image](https://github.com/Jarnsen/Victron2MQTT-HomeAssistant/assets/15807572/a36ac157-e226-4cdd-b34c-b91bf7b742ea)
